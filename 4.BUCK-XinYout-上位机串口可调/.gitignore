@@ -1,0 +1,23 @@
+.vscode
+#Keil Project screen layout file
+*.uvguix.*
+*.uvgui.
+#JLINK file
+JLinkLog.txt
+JLinkSettings.ini
+
+*.dbgconfig
+
+*.lst
+*.o
+*.d
+*.crf
+*.lnp
+*.htm
+*.build_log.htm
+*.dep
+*.iex
+*.i
+*.asm
+
+
